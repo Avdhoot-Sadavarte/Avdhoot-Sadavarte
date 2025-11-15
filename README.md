@@ -1,6 +1,7 @@
 - 👋 Hi, I’m @Avdhoot-Sadavarte.
 - 👀 I’m interested in web development.
 - 🌱 I’m currently learning HTML,CSS & JAVASCRIPT.
+-    Also now I completed C.
 -    AUTHOR-AVDHOOT.
 
 <!---
