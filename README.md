@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Avdhoot-Sadavarte.
 - 👀 I’m interested in Backend development.
-- 🌱 I’m currently learning JAVA,C++.
+- 🌱 I’m currently learning JAVA,C++,DBMS.
 -    Also now I completed C.
 -    AUTHOR-AVDHOOT.
 
